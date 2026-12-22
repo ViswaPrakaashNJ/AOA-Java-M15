@@ -71,8 +71,8 @@ For example:
 ```
 /*
 Program to implement Reverse a String
-Developed by: NIKESH KUMAR C
-Register Number: 212223040132
+Developed by: VISWA PRAKAASH N J
+Register Number: 212223040246
 */
 import java.util.*;
 
